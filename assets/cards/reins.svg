@@ -1,17 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Reins: A kill switch for spending agents: one passkey tap revokes access. TypeScript, Solidity / Monad"><title>Reins: A kill switch for spending agents: one passkey tap revokes access. TypeScript, Solidity / Monad</title><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#1d2950"/><stop offset="1" stop-color="#35507a"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#f5b14c" stop-opacity=".85"/><stop offset=".35" stop-color="#f5b14c" stop-opacity=".25"/><stop offset="1" stop-color="#f5b14c" stop-opacity="0"/></radialGradient>
-<radialGradient id="halo"><stop offset=".5" stop-color="#d8ecee" stop-opacity=".35"/><stop offset="1" stop-color="#d8ecee" stop-opacity="0"/></radialGradient>
-<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3c4" stop-opacity="0"/><stop offset="1" stop-color="#9fb3c4" stop-opacity=".42"/></linearGradient>
-</defs>
-<style>
-.flick{animation:f 3.4s ease-in-out infinite}@keyframes f{0%,100%{opacity:.95}45%{opacity:.7}55%{opacity:1}70%{opacity:.8}}
-.drift{animation:d 26s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(-140px)}}
-.float{animation:u 6s ease-in-out infinite alternate}@keyframes u{to{transform:translateY(-14px)}}
-.wave{animation:w 4s ease-in-out infinite alternate}@keyframes w{to{transform:skewY(4deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><rect x="1.5" y="1.5" width="417" height="167" rx="8" fill="#141b31" stroke="#26314f" stroke-width="3"/>
-<path d="M3 9a6 6 0 0 1 6-6H92V167H9a6 6 0 0 1-6-6Z" fill="#0b0f1c"/><circle class="flick" cx="48" cy="85" r="62" fill="url(#glow)" clip-path="inset(0)"/><path transform="translate(48 85)" d="M-5 -26H5V2H-5ZM-20 -14A26 26 0 1 0 20 -14L13 -7A16 16 0 1 1 -13 -7Z" fill="#f3ead7" fill-rule="evenodd"/>
-<text x="112" y="48" font-family="Georgia,'Times New Roman',serif" font-size="25" font-weight="700" fill="#f3ead7">Reins</text>
-<text font-family="Georgia,'Times New Roman',serif" font-size="16.5" fill="#c5d1dc"><tspan x="112" y="80">A kill switch for spending agents:</tspan><tspan x="112" y="102">one passkey tap revokes access.</tspan></text>
-<text x="112" y="142" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" fill="#49c5b1">TypeScript, Solidity / Monad</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Reins: A kill switch for spending agents: one passkey tap revokes access. TypeScript, Solidity / Monad"><title>Reins: A kill switch for spending agents: one passkey tap revokes access. TypeScript, Solidity / Monad</title>
+<defs><radialGradient id="p" cx=".55" cy=".45" r=".75"><stop offset=".5" stop-color="#f0dfb8"/><stop offset="1" stop-color="#cfa968"/></radialGradient></defs>
+<path d="M3.0 6.3L17.0 6.6L31.0 4.2L45.0 2.7L59.0 2.7L73.0 5.0L87.0 2.7L101.0 4.4L115.0 5.4L129.0 4.6L143.0 5.9L157.0 4.9L171.0 4.2L185.0 6.9L199.0 6.7L213.0 3.8L227.0 6.6L241.0 5.5L255.0 5.4L269.0 3.9L283.0 4.2L297.0 6.4L311.0 5.8L325.0 2.1L339.0 4.9L353.0 4.8L367.0 5.1L381.0 2.0L395.0 5.6L409.0 2.3L412.2 8.0L416.6 20.0L413.7 32.0L416.1 44.0L415.8 56.0L414.2 68.0L413.6 80.0L416.1 92.0L413.7 104.0L413.1 116.0L416.4 128.0L412.2 140.0L414.6 152.0L412.4 164.0L417.0 165.9L403.0 165.8L389.0 166.7L375.0 166.5L361.0 164.6L347.0 163.3L333.0 165.5L319.0 163.4L305.0 166.8L291.0 163.5L277.0 164.1L263.0 163.3L249.0 165.7L235.0 164.9L221.0 163.3L207.0 164.0L193.0 163.0L179.0 165.6L165.0 167.1L151.0 166.4L137.0 166.2L123.0 167.4L109.0 164.2L95.0 167.4L81.0 163.9L67.0 163.0L53.0 165.8L39.0 166.0L25.0 165.3L11.0 166.6L6.5 162.0L7.8 150.0L4.6 138.0L7.2 126.0L6.5 114.0L3.8 102.0L5.4 90.0L6.9 78.0L3.2 66.0L6.9 54.0L7.2 42.0L6.1 30.0L6.3 18.0Z" fill="url(#p)" stroke="#8a6231" stroke-width="1.5"/>
+<rect x="16" y="18" width="88" height="134" fill="#b3172b"/><rect x="21" y="23" width="78" height="124" fill="none" stroke="#e9b949" stroke-width="1.5"/>
+<path transform="translate(60 78)" d="M-5 -26H5V2H-5ZM-20 -14A26 26 0 1 0 20 -14L13 -7A16 16 0 1 1 -13 -7Z" fill="#f0dfb8" fill-rule="evenodd"/><text x="60" y="134" text-anchor="middle" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="12" font-weight="700" fill="#e9b949">No. 3</text>
+<text x="120" y="50" font-family="Rockwell,Georgia,'Times New Roman',serif" font-size="27" font-weight="700" fill="#1a0d0d">Reins</text><path d="M120 60H398" stroke="#b3172b" stroke-width="2.5"/>
+<text font-family="Rockwell,Georgia,'Times New Roman',serif" font-size="16" fill="#3d2417"><tspan x="120" y="86">A kill switch for spending agents:</tspan><tspan x="120" y="107">one passkey tap revokes access.</tspan></text>
+<text x="120" y="143" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#8f1022">TypeScript, Solidity / Monad</text></svg>

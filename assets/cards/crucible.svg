@@ -1,17 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Crucible: AI agents earn their spending limits by forecasting real prices on-chain. TypeScript / Hedera"><title>Crucible: AI agents earn their spending limits by forecasting real prices on-chain. TypeScript / Hedera</title><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#1d2950"/><stop offset="1" stop-color="#35507a"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#f5b14c" stop-opacity=".85"/><stop offset=".35" stop-color="#f5b14c" stop-opacity=".25"/><stop offset="1" stop-color="#f5b14c" stop-opacity="0"/></radialGradient>
-<radialGradient id="halo"><stop offset=".5" stop-color="#d8ecee" stop-opacity=".35"/><stop offset="1" stop-color="#d8ecee" stop-opacity="0"/></radialGradient>
-<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3c4" stop-opacity="0"/><stop offset="1" stop-color="#9fb3c4" stop-opacity=".42"/></linearGradient>
-</defs>
-<style>
-.flick{animation:f 3.4s ease-in-out infinite}@keyframes f{0%,100%{opacity:.95}45%{opacity:.7}55%{opacity:1}70%{opacity:.8}}
-.drift{animation:d 26s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(-140px)}}
-.float{animation:u 6s ease-in-out infinite alternate}@keyframes u{to{transform:translateY(-14px)}}
-.wave{animation:w 4s ease-in-out infinite alternate}@keyframes w{to{transform:skewY(4deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><rect x="1.5" y="1.5" width="417" height="167" rx="8" fill="#141b31" stroke="#26314f" stroke-width="3"/>
-<path d="M3 9a6 6 0 0 1 6-6H92V167H9a6 6 0 0 1-6-6Z" fill="#0b0f1c"/><circle class="flick" cx="48" cy="85" r="62" fill="url(#glow)" clip-path="inset(0)"/><path transform="translate(48 85)" d="M0 -26L22 -8L14 24H-14L-22 -8Z" fill="#f3ead7" fill-rule="evenodd"/>
-<text x="112" y="48" font-family="Georgia,'Times New Roman',serif" font-size="25" font-weight="700" fill="#f3ead7">Crucible</text>
-<text font-family="Georgia,'Times New Roman',serif" font-size="16.5" fill="#c5d1dc"><tspan x="112" y="80">AI agents earn their spending limits</tspan><tspan x="112" y="102">by forecasting real prices on-chain.</tspan></text>
-<text x="112" y="142" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" fill="#49c5b1">TypeScript / Hedera</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Crucible: AI agents earn their spending limits by forecasting real prices on-chain. TypeScript / Hedera"><title>Crucible: AI agents earn their spending limits by forecasting real prices on-chain. TypeScript / Hedera</title>
+<defs><radialGradient id="p" cx=".55" cy=".45" r=".75"><stop offset=".5" stop-color="#f0dfb8"/><stop offset="1" stop-color="#cfa968"/></radialGradient></defs>
+<path d="M3.0 4.3L17.0 5.0L31.0 2.6L45.0 5.4L59.0 2.5L73.0 4.0L87.0 3.3L101.0 4.4L115.0 5.4L129.0 3.2L143.0 4.8L157.0 2.2L171.0 5.6L185.0 2.4L199.0 6.7L213.0 4.4L227.0 4.8L241.0 6.5L255.0 4.8L269.0 3.1L283.0 5.3L297.0 2.6L311.0 6.7L325.0 6.9L339.0 2.4L353.0 2.7L367.0 3.5L381.0 6.2L395.0 3.9L409.0 3.6L416.3 8.0L414.8 20.0L416.9 32.0L416.8 44.0L413.8 56.0L412.8 68.0L416.4 80.0L416.9 92.0L414.8 104.0L413.2 116.0L412.4 128.0L415.8 140.0L413.2 152.0L412.0 164.0L417.0 163.9L403.0 163.3L389.0 164.7L375.0 167.8L361.0 164.6L347.0 163.7L333.0 163.3L319.0 167.6L305.0 168.0L291.0 165.0L277.0 166.2L263.0 165.9L249.0 167.4L235.0 167.8L221.0 163.2L207.0 165.1L193.0 165.6L179.0 167.6L165.0 165.1L151.0 164.3L137.0 163.1L123.0 165.8L109.0 164.0L95.0 167.9L81.0 166.6L67.0 163.6L53.0 163.4L39.0 165.8L25.0 166.7L11.0 163.5L3.1 162.0L7.3 150.0L3.2 138.0L5.5 126.0L3.4 114.0L7.9 102.0L4.0 90.0L4.9 78.0L3.3 66.0L5.9 54.0L6.2 42.0L7.4 30.0L5.5 18.0Z" fill="url(#p)" stroke="#8a6231" stroke-width="1.5"/>
+<rect x="16" y="18" width="88" height="134" fill="#b3172b"/><rect x="21" y="23" width="78" height="124" fill="none" stroke="#e9b949" stroke-width="1.5"/>
+<path transform="translate(60 78)" d="M0 -26L22 -8L14 24H-14L-22 -8Z" fill="#f0dfb8" fill-rule="evenodd"/><text x="60" y="134" text-anchor="middle" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="12" font-weight="700" fill="#e9b949">No. 1</text>
+<text x="120" y="50" font-family="Rockwell,Georgia,'Times New Roman',serif" font-size="27" font-weight="700" fill="#1a0d0d">Crucible</text><path d="M120 60H398" stroke="#b3172b" stroke-width="2.5"/>
+<text font-family="Rockwell,Georgia,'Times New Roman',serif" font-size="16" fill="#3d2417"><tspan x="120" y="86">AI agents earn their spending limits</tspan><tspan x="120" y="107">by forecasting real prices on-chain.</tspan></text>
+<text x="120" y="143" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#8f1022">TypeScript / Hedera</text></svg>

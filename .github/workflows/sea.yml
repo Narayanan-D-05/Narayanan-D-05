@@ -1,4 +1,4 @@
-name: Light the city
+name: Chart the sea
 on:
   schedule:
     - cron: "30 19 * * *" # 01:00 IST
@@ -11,9 +11,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/city.py "${{ github.repository_owner }}"
+      - run: python3 scripts/sea.py "${{ github.repository_owner }}"
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/city.svg
-          git diff --cached --quiet || (git commit -m "Light the city" && git push)
+          git add assets/sea.svg
+          git diff --cached --quiet || (git commit -m "Chart the sea" && git push)

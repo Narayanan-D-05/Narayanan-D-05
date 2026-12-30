@@ -1,17 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Corvex: One fair opening price for tokenized stocks, as a Uniswap v4 hook. Solidity, TypeScript"><title>Corvex: One fair opening price for tokenized stocks, as a Uniswap v4 hook. Solidity, TypeScript</title><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#1d2950"/><stop offset="1" stop-color="#35507a"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#f5b14c" stop-opacity=".85"/><stop offset=".35" stop-color="#f5b14c" stop-opacity=".25"/><stop offset="1" stop-color="#f5b14c" stop-opacity="0"/></radialGradient>
-<radialGradient id="halo"><stop offset=".5" stop-color="#d8ecee" stop-opacity=".35"/><stop offset="1" stop-color="#d8ecee" stop-opacity="0"/></radialGradient>
-<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3c4" stop-opacity="0"/><stop offset="1" stop-color="#9fb3c4" stop-opacity=".42"/></linearGradient>
-</defs>
-<style>
-.flick{animation:f 3.4s ease-in-out infinite}@keyframes f{0%,100%{opacity:.95}45%{opacity:.7}55%{opacity:1}70%{opacity:.8}}
-.drift{animation:d 26s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(-140px)}}
-.float{animation:u 6s ease-in-out infinite alternate}@keyframes u{to{transform:translateY(-14px)}}
-.wave{animation:w 4s ease-in-out infinite alternate}@keyframes w{to{transform:skewY(4deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><rect x="1.5" y="1.5" width="417" height="167" rx="8" fill="#141b31" stroke="#26314f" stroke-width="3"/>
-<path d="M3 9a6 6 0 0 1 6-6H92V167H9a6 6 0 0 1-6-6Z" fill="#0b0f1c"/><circle class="flick" cx="48" cy="85" r="62" fill="url(#glow)" clip-path="inset(0)"/><path transform="translate(48 85)" d="M-26 -16H26V-9H4V16H16V24H-16V16H-4V-9H-26Z" fill="#f3ead7" fill-rule="evenodd"/>
-<text x="112" y="48" font-family="Georgia,'Times New Roman',serif" font-size="25" font-weight="700" fill="#f3ead7">Corvex</text>
-<text font-family="Georgia,'Times New Roman',serif" font-size="16.5" fill="#c5d1dc"><tspan x="112" y="80">One fair opening price for tokenized</tspan><tspan x="112" y="102">stocks, as a Uniswap v4 hook.</tspan></text>
-<text x="112" y="142" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" fill="#49c5b1">Solidity, TypeScript</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Corvex: One fair opening price for tokenized stocks, as a Uniswap v4 hook. Solidity, TypeScript"><title>Corvex: One fair opening price for tokenized stocks, as a Uniswap v4 hook. Solidity, TypeScript</title>
+<defs><radialGradient id="p" cx=".55" cy=".45" r=".75"><stop offset=".5" stop-color="#f0dfb8"/><stop offset="1" stop-color="#cfa968"/></radialGradient></defs>
+<path d="M3.0 2.4L17.0 5.7L31.0 3.9L45.0 4.8L59.0 4.4L73.0 5.0L87.0 6.1L101.0 3.0L115.0 5.9L129.0 2.0L143.0 4.1L157.0 3.4L171.0 5.8L185.0 3.7L199.0 4.8L213.0 2.3L227.0 7.0L241.0 4.5L255.0 3.9L269.0 2.7L283.0 3.5L297.0 6.7L311.0 5.9L325.0 6.5L339.0 5.8L353.0 4.6L367.0 6.0L381.0 6.8L395.0 5.7L409.0 2.5L413.8 8.0L414.1 20.0L416.1 32.0L412.8 44.0L414.9 56.0L412.0 68.0L414.0 80.0L412.8 92.0L412.2 104.0L415.2 116.0L416.3 128.0L413.7 140.0L415.8 152.0L416.1 164.0L417.0 164.1L403.0 164.1L389.0 167.6L375.0 164.1L361.0 164.4L347.0 163.8L333.0 166.0L319.0 164.6L305.0 164.2L291.0 167.8L277.0 164.3L263.0 165.8L249.0 164.3L235.0 167.2L221.0 166.2L207.0 166.6L193.0 167.8L179.0 166.2L165.0 166.1L151.0 167.7L137.0 167.3L123.0 163.0L109.0 165.5L95.0 164.5L81.0 165.1L67.0 163.2L53.0 166.7L39.0 164.6L25.0 166.6L11.0 164.5L4.5 162.0L6.1 150.0L7.9 138.0L3.2 126.0L5.9 114.0L5.6 102.0L4.9 90.0L3.1 78.0L4.3 66.0L7.9 54.0L3.0 42.0L3.9 30.0L3.2 18.0Z" fill="url(#p)" stroke="#8a6231" stroke-width="1.5"/>
+<rect x="16" y="18" width="88" height="134" fill="#b3172b"/><rect x="21" y="23" width="78" height="124" fill="none" stroke="#e9b949" stroke-width="1.5"/>
+<path transform="translate(60 78)" d="M-3 -26H3V-20H24L32 4H12L20 -14H3V18H14V25H-14V18H-3V-14H-20L-12 4H-32L-24 -20H-3Z" fill="#f0dfb8" fill-rule="evenodd"/><text x="60" y="134" text-anchor="middle" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="12" font-weight="700" fill="#e9b949">No. 5</text>
+<text x="120" y="50" font-family="Rockwell,Georgia,'Times New Roman',serif" font-size="27" font-weight="700" fill="#1a0d0d">Corvex</text><path d="M120 60H398" stroke="#b3172b" stroke-width="2.5"/>
+<text font-family="Rockwell,Georgia,'Times New Roman',serif" font-size="16" fill="#3d2417"><tspan x="120" y="86">One fair opening price for tokenized</tspan><tspan x="120" y="107">stocks, as a Uniswap v4 hook.</tspan></text>
+<text x="120" y="143" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#8f1022">Solidity, TypeScript</text></svg>
