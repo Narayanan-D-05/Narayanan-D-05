@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370" role="img" aria-label="Clerk file: smart contracts and the apps around them, with a focus on spending limits for AI agents"><title>Clerk file: smart contracts and the apps around them, with a focus on spending limits for AI agents</title><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#1d2950"/><stop offset="1" stop-color="#35507a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#f5b14c" stop-opacity=".85"/><stop offset=".35" stop-color="#f5b14c" stop-opacity=".25"/><stop offset="1" stop-color="#f5b14c" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop offset=".5" stop-color="#d8ecee" stop-opacity=".35"/><stop offset="1" stop-color="#d8ecee" stop-opacity="0"/></radialGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3c4" stop-opacity="0"/><stop offset="1" stop-color="#9fb3c4" stop-opacity=".42"/></linearGradient>
+</defs>
+<style>
+.flick{animation:f 3.4s ease-in-out infinite}@keyframes f{0%,100%{opacity:.95}45%{opacity:.7}55%{opacity:1}70%{opacity:.8}}
+.drift{animation:d 26s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(-140px)}}
+.float{animation:u 6s ease-in-out infinite alternate}@keyframes u{to{transform:translateY(-14px)}}
+.wave{animation:w 4s ease-in-out infinite alternate}@keyframes w{to{transform:skewY(4deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="1.5" y="1.5" width="817" height="367" rx="10" fill="#141b31" stroke="#26314f" stroke-width="3"/>
+<clipPath id="c"><rect x="28" y="56" width="236" height="286" rx="6"/></clipPath><g clip-path="url(#c)"><path fill="url(#sky)" d="M0 0H300V370H0Z"/><circle cx="146" cy="150" r="96" fill="#dcebe8" opacity=".9"/><g transform="translate(146 152) scale(.95)"><g stroke-linejoin="round">
+<g class="wave" style="transform-origin:0px 150px"><path d="M30 142Q130 96 215 134Q262 150 318 112Q292 176 226 172Q130 160 40 188Z" fill="#49c5b1"/><path d="M52 164Q140 136 224 158Q262 160 318 112Q292 176 226 172Q130 160 40 188Z" fill="#2c8f86"/></g>
+<path d="M-128 330Q-122 214 -58 176L0 164L58 176Q122 214 128 330Z" fill="#2a2140"/>
+<path d="M58 176Q122 214 128 330H74Q82 232 34 180Z" fill="#1b1530"/>
+<path d="M-58 176L-14 252L0 330H-34L-84 214Z" fill="#43345f"/><path d="M58 176L14 252L0 330H34L84 214Z" fill="#382b52"/>
+<path d="M-16 176L0 262L16 176Z" fill="#f3ead7"/><path d="M-17 128H17V180L0 194L-17 180Z" fill="#d9ab92"/>
+<path d="M-60 150Q0 196 60 150L66 184Q0 226 -66 184Z" fill="#49c5b1"/><path d="M-66 184Q0 226 66 184L64 172Q0 212 -64 172Z" fill="#2c8f86"/>
+<path d="M-64 30Q-88 80 -72 142L-50 118L-46 152L-28 116H34L50 152L54 116L76 140Q88 78 62 28Z" fill="#6f93a6"/>
+<path d="M-50 40Q-54 98 -30 124L0 146L30 124Q54 98 50 40Q0 6 -50 40Z" fill="#f6d3bd"/><path d="M-34 118Q0 128 34 118L0 146Z" fill="#dda98f"/>
+<path d="M-11 124Q3 131 14 121" fill="none" stroke="#6b3b3b" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M14 80Q32 66 47 78Q45 96 30 97Q18 95 14 80Z" fill="#fff"/><ellipse cx="31" cy="84" rx="9" ry="12" fill="#f5b14c"/><ellipse cx="31" cy="85" rx="4" ry="8" fill="#4a2410"/><circle cx="35" cy="79" r="3" fill="#fff"/>
+<path d="M11 81Q30 61 50 76" fill="none" stroke="#1d1830" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M-62 26L-44 46Q-16 44 5 60L3 98L-8 108Q-46 106 -57 78Z" fill="#f3ead7"/><path d="M-62 26L-44 46L-52 60Z" fill="#c8553d"/>
+<path d="M-42 82Q-26 66 -9 84Q-26 90 -42 82Z" fill="#1d1830"/><circle class="flick" cx="-25" cy="80" r="3.6" fill="#f5b14c"/>
+<path d="M-50 92L-26 98M-48 100L-28 103" stroke="#c8553d" stroke-width="3" stroke-linecap="round"/><path d="M-10 58L-4 76" stroke="#c8553d" stroke-width="5" stroke-linecap="round"/>
+<path d="M-72 62Q-86 -2 -34 -26L-46 -46L-8 -32L6 -54L22 -30L56 -36L48 -16Q86 10 72 70L56 40L48 66L32 34L20 62L4 30L-14 52L-26 30L-46 44L-54 28Z" fill="#b9d6dc"/>
+<path d="M48 -16Q86 10 72 70L56 40L48 66L32 34Q52 14 48 -16Z" fill="#8bb0bf"/><path d="M-50 2Q-34 -18 -6 -16M8 -12Q24 -14 34 -4" fill="none" stroke="#eefafa" stroke-width="5" stroke-linecap="round"/>
+<path d="M-84 214Q-150 226 -176 176L-150 158Q-134 190 -76 186Z" fill="#43345f"/><path d="M-180 180L-150 154L-142 164L-170 192Z" fill="#f5b14c"/><path d="M-184 168Q-180 148 -160 146Q-148 150 -152 162L-170 182Z" fill="#f6d3bd"/></g></g></g>
+<text x="28" y="38" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="14" letter-spacing="3" fill="#f5b14c">CLERK FILE 05</text><circle class="flick" cx="786" cy="33" r="7" fill="#f5b14c"/><path d="M300 74H792" stroke="#26314f" stroke-width="2"/>
+<text x="300" y="60" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="700" fill="#f3ead7">The Lampkeeper on duty</text><g><text x="300" y="112" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" letter-spacing="2" fill="#49c5b1">OFFICE</text><text x="300" y="133" font-family="Georgia,'Times New Roman',serif" font-size="20" fill="#f3ead7">Smart contracts and the apps around them</text></g><g><text x="300" y="160" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" letter-spacing="2" fill="#49c5b1">SPECIALTY</text><text x="300" y="181" font-family="Georgia,'Times New Roman',serif" font-size="20" fill="#f3ead7">Spending limits for AI agents</text></g><g><text x="300" y="208" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" letter-spacing="2" fill="#49c5b1">ALSO ON FILE</text><text x="300" y="229" font-family="Georgia,'Times New Roman',serif" font-size="20" fill="#f3ead7">Fair-price markets, held payments, private games</text></g><g><text x="300" y="256" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" letter-spacing="2" fill="#49c5b1">TOOLS</text><text x="300" y="277" font-family="Georgia,'Times New Roman',serif" font-size="20" fill="#f3ead7">TypeScript, Solidity, Rust, Move, Aiken</text></g><g><text x="300" y="304" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" letter-spacing="2" fill="#49c5b1">STATUS</text><text x="300" y="325" font-family="Georgia,'Times New Roman',serif" font-size="20" fill="#f3ead7">Lamp lit. Currently building.</text></g></svg>

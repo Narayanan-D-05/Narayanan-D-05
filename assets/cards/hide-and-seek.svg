@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" width="420" height="170" role="img" aria-label="Hide &amp; Seek: A game where even the blockchain cannot see which box you picked. TypeScript, Solidity / Zama FHE"><title>Hide &amp; Seek: A game where even the blockchain cannot see which box you picked. TypeScript, Solidity / Zama FHE</title><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset=".6" stop-color="#1d2950"/><stop offset="1" stop-color="#35507a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#f5b14c" stop-opacity=".85"/><stop offset=".35" stop-color="#f5b14c" stop-opacity=".25"/><stop offset="1" stop-color="#f5b14c" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop offset=".5" stop-color="#d8ecee" stop-opacity=".35"/><stop offset="1" stop-color="#d8ecee" stop-opacity="0"/></radialGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb3c4" stop-opacity="0"/><stop offset="1" stop-color="#9fb3c4" stop-opacity=".42"/></linearGradient>
+</defs>
+<style>
+.flick{animation:f 3.4s ease-in-out infinite}@keyframes f{0%,100%{opacity:.95}45%{opacity:.7}55%{opacity:1}70%{opacity:.8}}
+.drift{animation:d 26s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(-140px)}}
+.float{animation:u 6s ease-in-out infinite alternate}@keyframes u{to{transform:translateY(-14px)}}
+.wave{animation:w 4s ease-in-out infinite alternate}@keyframes w{to{transform:skewY(4deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="1.5" y="1.5" width="417" height="167" rx="8" fill="#141b31" stroke="#26314f" stroke-width="3"/>
+<path d="M3 9a6 6 0 0 1 6-6H92V167H9a6 6 0 0 1-6-6Z" fill="#0b0f1c"/><circle class="flick" cx="48" cy="85" r="62" fill="url(#glow)" clip-path="inset(0)"/><path transform="translate(48 85)" d="M-30 0Q0 -32 30 0Q0 32 -30 0ZM0 -11a11 11 0 1 0 .1 0Z" fill="#f3ead7" fill-rule="evenodd"/>
+<text x="112" y="48" font-family="Georgia,'Times New Roman',serif" font-size="25" font-weight="700" fill="#f3ead7">Hide &amp; Seek</text>
+<text font-family="Georgia,'Times New Roman',serif" font-size="16.5" fill="#c5d1dc"><tspan x="112" y="80">A game where even the blockchain</tspan><tspan x="112" y="102">cannot see which box you picked.</tspan></text>
+<text x="112" y="142" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="13" fill="#49c5b1">TypeScript, Solidity / Zama FHE</text></svg>
