@@ -24,17 +24,17 @@
 ## 📜 The bounty board
 
 <p align="center">
-  <a href="https://github.com/Narayanan-D-05/Crucible"><img src="assets/cards/crucible.svg" width="410" alt="Crucible" /></a>
-  <a href="https://github.com/Narayanan-D-05/Bonded"><img src="assets/cards/bonded.svg" width="410" alt="Bonded" /></a>
-  <a href="https://github.com/Narayanan-D-05/Reins"><img src="assets/cards/reins.svg" width="410" alt="Reins" /></a>
-  <a href="https://github.com/Narayanan-D-05/companion"><img src="assets/cards/companion.svg" width="410" alt="companion" /></a>
-  <a href="https://github.com/Narayanan-D-05/Corvex"><img src="assets/cards/corvex.svg" width="410" alt="Corvex" /></a>
-  <a href="https://github.com/Narayanan-D-05/Solvane"><img src="assets/cards/solvane.svg" width="410" alt="Solvane" /></a>
-  <a href="https://github.com/Narayanan-D-05/undo-send"><img src="assets/cards/undo-send.svg" width="410" alt="undo-send" /></a>
-  <a href="https://github.com/Narayanan-D-05/Hide-and-Seek"><img src="assets/cards/hide-and-seek.svg" width="410" alt="Hide-and-Seek" /></a>
+  <a href="https://github.com/Narayanan-D-05/Crucible"><img src="assets/cards/crucible.svg" width="200" alt="Crucible: AI agents earn their spending limits by forecasting real prices." /></a>
+  <a href="https://github.com/Narayanan-D-05/Bonded"><img src="assets/cards/bonded.svg" width="200" alt="Bonded: Checks every fact behind an invoice before an AI agent can pay it." /></a>
+  <a href="https://github.com/Narayanan-D-05/Reins"><img src="assets/cards/reins.svg" width="200" alt="Reins: A kill switch for AI agents that spend. One passkey tap stops them." /></a>
+  <a href="https://github.com/Narayanan-D-05/companion"><img src="assets/cards/companion.svg" width="200" alt="Companion: Family is the second key when a student pays someone new." /></a>
+  <a href="https://github.com/Narayanan-D-05/Corvex"><img src="assets/cards/corvex.svg" width="200" alt="Corvex: One fair opening price for tokenized stocks, as a Uniswap v4 hook." /></a>
+  <a href="https://github.com/Narayanan-D-05/Solvane"><img src="assets/cards/solvane.svg" width="200" alt="Solvane: Fixed-payout downside cover on SOL, resolved by Pyth. On devnet." /></a>
+  <a href="https://github.com/Narayanan-D-05/undo-send"><img src="assets/cards/undo-send.svg" width="200" alt="Undo Send: Cardano payments you can cancel, and that return if never claimed." /></a>
+  <a href="https://github.com/Narayanan-D-05/Hide-and-Seek"><img src="assets/cards/hide-and-seek.svg" width="200" alt="Hide & Seek: A game where even the blockchain cannot see which box you picked." /></a>
 </p>
 
-<p align="center"><sub>Most of these are hackathon builds running on test networks.</sub></p>
+<p align="center"><sub>Rewards are bytes of code in each repo. Most of these are hackathon builds running on test networks.</sub></p>
 
 ## ⚔️ The armoury
 
