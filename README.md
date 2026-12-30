@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/clips/banner.webp" width="100%" alt="Captain's log, Narayanan D: As long as I live, there are infinite commits. A lone fighter on a rooftop faces a giant fire-breathing dragon" /></p>
+<p align="center"><img src="assets/clips/captains-log.webp" width="100%" alt="Captain's log, Narayanan D: As long as I live, there are infinite commits. A lone fighter on a rooftop faces a giant fire-breathing dragon" /></p>
 
 <p align="center">
   <a href="https://github.com/Narayanan-D-05?tab=followers"><img src="https://img.shields.io/github/followers/Narayanan-D-05?style=for-the-badge&logo=github&label=Crew&color=b3172b&labelColor=2a1010" alt="GitHub followers" /></a>
@@ -101,5 +101,5 @@ Each swell is one week of the past year, and it rises with that week's contribut
 
 <p align="center"><img src="assets/sea.svg" width="100%" alt="My contributions from the past year, drawn as a sea with a ship on the highest wave" /></p>
 
-<p align="center"><img src="assets/clips/crew.webp" width="100%" alt="I'm gonna be King of the Pirates! Monkey D. Luffy. White-haired Luffy leaning back with his arms behind his head" /></p>
+<p align="center"><img src="assets/clips/king-of-the-pirates.webp" width="100%" alt="I'm gonna be King of the Pirates! Monkey D. Luffy. White-haired Luffy leaning back with his arms behind his head" /></p>
 
