@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/clips/banner.webp" width="100%" alt="Narayanan D. A lone fighter on a rooftop faces a giant fire-breathing dragon" /></p>
+<p align="center"><img src="assets/clips/banner.webp" width="100%" alt="Captain's log, Narayanan D: As long as I live, there are unlimited commits. A lone fighter on a rooftop faces a giant fire-breathing dragon" /></p>
 
 <p align="center">
   <a href="https://github.com/Narayanan-D-05?tab=followers"><img src="https://img.shields.io/github/followers/Narayanan-D-05?style=for-the-badge&logo=github&label=Crew&color=b3172b&labelColor=2a1010" alt="GitHub followers" /></a>
