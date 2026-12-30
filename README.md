@@ -101,6 +101,5 @@ Each swell is one week of the past year, and it rises with that week's contribut
 
 <p align="center"><img src="assets/sea.svg" width="100%" alt="My contributions from the past year, drawn as a sea with a ship on the highest wave" /></p>
 
-<p align="center"><img src="assets/clips/crew.webp" width="100%" alt="Room for one more on the crew. White-haired Luffy leaning back with his arms behind his head" /></p>
+<p align="center"><img src="assets/clips/crew.webp" width="100%" alt="I'm gonna be King of the Pirates! Monkey D. Luffy. White-haired Luffy leaning back with his arms behind his head" /></p>
 
-<p align="center"><sub><i>One Piece</i> and its characters belong to Eiichiro Oda, Shueisha and Toei Animation. This is a fan's profile, not an official page.</sub></p>
